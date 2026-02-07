@@ -2,29 +2,414 @@
     xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
-    android:viewportWidth="108"
-    android:viewportHeight="108">
-    <path android:pathData="M31,63.928c0,0 6.4,-11 12.1,-13.1c7.2,-2.6 26,-1.4 26,-1.4l38.1,38.1L107,108.928l-32,-1L31,63.928z">
-        <aapt:attr name="android:fillColor">
-            <gradient
-                android:endX="85.84757"
-                android:endY="92.4963"
-                android:startX="42.9492"
-                android:startY="49.59793"
-                android:type="linear">
-                <item
-                    android:color="#44000000"
-                    android:offset="0.0" />
-                <item
-                    android:color="#00000000"
-                    android:offset="1.0" />
-            </gradient>
-        </aapt:attr>
-    </path>
+    android:viewportWidth="578"
+    android:viewportHeight="578">
+    <group
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        android:pivotX="289"
+        android:pivotY="289">
     <path
-        android:fillColor="#FFFFFF"
-        android:fillType="nonZero"
-        android:pathData="M65.3,45.828l3.8,-6.6c0.2,-0.4 0.1,-0.9 -0.3,-1.1c-0.4,-0.2 -0.9,-0.1 -1.1,0.3l-3.9,6.7c-6.3,-2.8 -13.4,-2.8 -19.7,0l-3.9,-6.7c-0.2,-0.4 -0.7,-0.5 -1.1,-0.3C38.8,38.328 38.7,38.828 38.9,39.228l3.8,6.6C36.2,49.428 31.7,56.028 31,63.928h46C76.3,56.028 71.8,49.428 65.3,45.828zM43.4,57.328c-0.8,0 -1.5,-0.5 -1.8,-1.2c-0.3,-0.7 -0.1,-1.5 0.4,-2.1c0.5,-0.5 1.4,-0.7 2.1,-0.4c0.7,0.3 1.2,1 1.2,1.8C45.3,56.528 44.5,57.328 43.4,57.328L43.4,57.328zM64.6,57.328c-0.8,0 -1.5,-0.5 -1.8,-1.2s-0.1,-1.5 0.4,-2.1c0.5,-0.5 1.4,-0.7 2.1,-0.4c0.7,0.3 1.2,1 1.2,1.8C66.5,56.528 65.6,57.328 64.6,57.328L64.6,57.328z"
-        android:strokeWidth="1"
-        android:strokeColor="#00000000" />
+        android:fillColor="#3CA1E6"
+        android:pathData="M300 80H320V100H300V80Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M240 100H260V120H240V100Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M300 100H320V120H300V100Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M320 100H340V120H320V100Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M280 120H300V140H280V120Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M300 120H320V140H300V120Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M320 120H340V140H320V120Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M300 140H320V160H300V140Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M240 160H260V180H240V160Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M280 160H300V180H280V160Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M300 160H320V180H300V160Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M320 160H340V180H320V160Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M260 180H280V200H260V180Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M300 180H320V200H300V180Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M240 200H260V220H240V200Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M280 200H300V220H280V200Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M320 200H340V220H320V200Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M80 240H100V260H80V240Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M120 240H140V260H120V240Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M160 240H180V260H160V240Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M200 240H220V260H200V240Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M260 240H280V260H260V240Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M320 240H340V260H320V240Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M400 240H420V260H400V240Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M460 240H480V260H460V240Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M120 260H140V280H120V260Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M140 260H160V280H140V260Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M160 260H180V280H160V260Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M180 260H200V280H180V260Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M240 260H260V280H240V260Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M280 260H300V280H280V260Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M300 260H320V280H300V260Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M340 260H360V280H340V260Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M380 260H400V280H380V260Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M420 260H440V280H420V260Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M100 280H120V300H100V280Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M160 280H180V300H160V280Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M200 280H220V300H200V280Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M220 280H240V300H220V280Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M260 280H280V300H260V280Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M280 280H300V300H280V280Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M300 280H320V300H300V280Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M340 280H360V300H340V280Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M360 280H380V300H360V280Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M380 280H400V300H380V280Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M440 280H460V300H440V280Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M460 280H480V300H460V280Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M100 300H120V320H100V300Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M120 300H140V320H120V300Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M140 300H160V320H140V300Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M160 300H180V320H160V300Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M180 300H200V320H180V300Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M220 300H240V320H220V300Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M300 300H320V320H300V300Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M320 300H340V320H320V300Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M340 300H360V320H340V300Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M380 300H400V320H380V300Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M400 300H420V320H400V300Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M420 300H440V320H420V300Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M460 300H480V320H460V300Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M480 300H500V320H480V300Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M80 320H100V340H80V320Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M120 320H140V340H120V320Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M140 320H160V340H140V320Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M200 320H220V340H200V320Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M280 320H300V340H280V320Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M300 320H320V340H300V320Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M340 320H360V340H340V320Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M360 320H380V340H360V320Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M380 320H400V340H380V320Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M440 320H460V340H440V320Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M240 340H260V360H240V340Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M260 340H280V360H260V340Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M280 340H300V360H280V340Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M360 340H380V360H360V340Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M440 340H460V360H440V340Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M460 340H480V360H460V340Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M260 360H280V380H260V360Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M320 360H340V380H320V360Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M400 360H420V380H400V360Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M460 360H480V380H460V360Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M480 360H500V380H480V360Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M280 380H300V400H280V380Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M360 380H380V400H360V380Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M440 380H460V400H440V380Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M240 400H260V420H240V400Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M320 400H340V420H320V400Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M360 400H380V420H360V400Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M400 400H420V420H400V400Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M440 400H460V420H440V400Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M480 400H500V420H480V400Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M260 420H280V440H260V420Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M280 420H300V440H280V420Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M300 420H320V440H300V420Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M340 420H360V440H340V420Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M380 420H400V440H380V420Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M420 420H440V440H420V420Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M460 420H480V440H460V420Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M240 440H260V460H240V440Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M260 440H280V460H260V440Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M280 440H300V460H280V440Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M300 440H320V460H300V440Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M340 440H360V460H340V440Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M360 440H380V460H360V440Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M380 440H400V460H380V440Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M420 440H440V460H420V440Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M440 440H460V460H440V440Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M480 440H500V460H480V440Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M260 460H280V480H260V460Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M300 460H320V480H300V460Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M320 460H340V480H320V460Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M340 460H360V480H340V460Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M380 460H400V480H380V460Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M400 460H420V480H400V460Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M420 460H440V480H420V460Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M460 460H480V480H460V460Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M480 460H500V480H480V460Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M240 480H260V500H240V480Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M260 480H280V500H260V480Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M280 480H300V500H280V480Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M300 480H320V500H300V480Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M340 480H360V500H340V480Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M360 480H380V500H360V480Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M380 480H400V500H380V480Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M420 480H440V500H420V480Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M440 480H460V500H440V480Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M480 480H500V500H480V480Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:fillType="evenOdd"
+        android:pathData="M80 80h140v140h-140ZM100.0 100.0h100.0v100.0h-100.0Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:fillType="evenOdd"
+        android:pathData="M360 80h140v140h-140ZM380.0 100.0h100.0v100.0h-100.0Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M120 120H180V180H120V120Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M400 120H460V180H400V120Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:fillType="evenOdd"
+        android:pathData="M80 360h140v140h-140ZM100.0 380.0h100.0v100.0h-100.0Z" />
+    <path
+        android:fillColor="#3CA1E6"
+        android:pathData="M120 400H180V460H120V400Z" />
+    </group>
 </vector>
