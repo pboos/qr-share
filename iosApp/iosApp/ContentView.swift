@@ -14,6 +14,11 @@ struct ContentView: View {
     var body: some View {
         ComposeView()
             .ignoresSafeArea()
+            .onContinueUserActivity(NSUserActivityTypeBrowsingWeb) { userActivity in
+                if let url = userActivity.webpageURL {
+                    MainViewControllerKt.setSharedText(text: url.absoluteString)
+                }
+            }
     }
 }
 
