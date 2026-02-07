@@ -41,8 +41,9 @@ fun ShareScreen(sharedText: String) {
                         ) {
                             val qrCodePainter = rememberQrCodePainter(parsed.url) {
                                 shapes {
-                                    ball = QrBallShape.roundCorners(.25f)
-                                    darkPixel = QrPixelShape.roundCorners()
+                                    ball = QrBallShape.roundCorners(.2f)
+                                    darkPixel = QrPixelShape.roundCorners(.2f)
+                                    frame = QrFrameShape.roundCorners(0.2f)
                                 }
                             }
 
